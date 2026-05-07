@@ -1,0 +1,18 @@
+[
+  {
+    "_id": "admin_1",
+    "name": "Admin User",
+    "email": "admin@food.com",
+    "password": "$2a$10$76/yR0W1w.zC/7o0h.vTmeP9Y7S3b3TzM4u1S1K.V/7fD/K.G0/o.",
+    "role": "admin",
+    "createdAt": "2026-04-14T06:00:00.000Z"
+  },
+  {
+    "name": "prince",
+    "email": "p@gmail.com",
+    "password": "$2b$10$Wbso2f8Lxkex7Vz3yeBmMOnoe8HU5gjvTllWqdx.H4F/BGOkiS5L6",
+    "role": "user",
+    "_id": "177614795096060jcj2yvy",
+    "createdAt": "2026-04-14T06:25:50.960Z"
+  }
+]
